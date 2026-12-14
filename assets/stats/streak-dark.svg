@@ -18,7 +18,7 @@
   <line x1="330" y1="26" x2="330" y2="140" stroke="#30363d" stroke-width="1"/>
 
   <!-- Left column: Total Contributions -->
-  <text x="82.5" y="72" text-anchor="middle" class="big-num">67</text>
+  <text x="82.5" y="72" text-anchor="middle" class="big-num">69</text>
   <text x="82.5" y="102" text-anchor="middle" class="side-label">Total Contributions</text>
   <text x="82.5" y="124" text-anchor="middle" class="date-sub">May 21, 2026 - Present</text>
 
