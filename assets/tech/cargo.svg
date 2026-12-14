@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Cargo">
+  <rect x="4" y="4" width="248" height="248" rx="52" fill="#161b22" stroke="#30363d" stroke-width="6"/>
+  <polygon points="128,44 202,84 128,124 54,84" fill="#e6a23c"/>
+  <polygon points="54,84 128,124 128,204 54,164" fill="#c77d1e"/>
+  <polygon points="202,84 128,124 128,204 202,164" fill="#9a5b13"/>
+  <path d="M128,44 L202,84 L202,164 L128,204 L54,164 L54,84 Z" fill="none" stroke="#f5d08a" stroke-width="6" stroke-linejoin="round"/>
+  <line x1="128" y1="124" x2="128" y2="204" stroke="#f5d08a" stroke-width="6"/>
+  <line x1="88" y1="66" x2="162" y2="106" stroke="#7c470b" stroke-width="8"/>
+</svg>

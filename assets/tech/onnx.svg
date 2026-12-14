@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="ONNX Runtime">
+  <rect x="4" y="4" width="248" height="248" rx="52" fill="#161b22" stroke="#30363d" stroke-width="6"/>
+  <g stroke="#1793D1" stroke-width="7" stroke-linecap="round">
+    <line x1="76" y1="74" x2="180" y2="74"/>
+    <line x1="76" y1="74" x2="128" y2="138"/>
+    <line x1="180" y1="74" x2="128" y2="138"/>
+    <line x1="76" y1="74" x2="76" y2="152"/>
+    <line x1="180" y1="74" x2="180" y2="152"/>
+    <line x1="76" y1="152" x2="180" y2="152"/>
+  </g>
+  <circle cx="76" cy="74" r="16" fill="#0d1117" stroke="#38bdf8" stroke-width="7"/>
+  <circle cx="180" cy="74" r="16" fill="#0d1117" stroke="#38bdf8" stroke-width="7"/>
+  <circle cx="128" cy="138" r="18" fill="#1793D1" stroke="#e6edf3" stroke-width="5"/>
+  <circle cx="76" cy="152" r="14" fill="#0d1117" stroke="#1793D1" stroke-width="6"/>
+  <circle cx="180" cy="152" r="14" fill="#0d1117" stroke="#1793D1" stroke-width="6"/>
+  <text x="128" y="216" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="36" font-weight="800" letter-spacing="2" fill="#e6edf3">ONNX</text>
+</svg>

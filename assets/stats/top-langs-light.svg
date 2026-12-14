@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="165" viewBox="0 0 320 165" fill="none" role="img" aria-label="Top Languages for Kuda-Gara25">
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="20" y="24" width="280" height="10" rx="5" ry="5"/>
+    </clipPath>
+  </defs>
+  <style>
+    .lang-name { font: 600 12.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #24292f; }
+    .lang-pct { font: 500 11.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #57606a; }
+  </style>
+  <rect x="20" y="24" width="280" height="10" rx="5" ry="5" fill="#eaeef2"/>
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="20.00" y="24" width="195.73" height="10" fill="#aace60"/>
+    <rect x="215.73" y="24" width="52.27" height="10" fill="#dea584"/>
+    <rect x="268.00" y="24" width="8.00" height="10" fill="#3572A5"/>
+    <rect x="276.00" y="24" width="8.00" height="10" fill="#f34b7d"/>
+    <rect x="284.00" y="24" width="8.00" height="10" fill="#555555"/>
+    <rect x="292.00" y="24" width="8.00" height="10" fill="#012456"/>
+  </g>
+  <g transform="translate(22, 64)"><circle cx="5" cy="0" r="5" fill="#aace60"/><text x="16" y="4" class="lang-name">HLSL</text><text x="16" y="19" class="lang-pct">77.3%</text></g>
+  <g transform="translate(167, 64)"><circle cx="5" cy="0" r="5" fill="#dea584"/><text x="16" y="4" class="lang-name">Rust</text><text x="16" y="19" class="lang-pct">20.4%</text></g>
+  <g transform="translate(22, 98)"><circle cx="5" cy="0" r="5" fill="#3572A5"/><text x="16" y="4" class="lang-name">Python</text><text x="16" y="19" class="lang-pct">1.3%</text></g>
+  <g transform="translate(167, 98)"><circle cx="5" cy="0" r="5" fill="#f34b7d"/><text x="16" y="4" class="lang-name">C++</text><text x="16" y="19" class="lang-pct">0.9%</text></g>
+  <g transform="translate(22, 132)"><circle cx="5" cy="0" r="5" fill="#555555"/><text x="16" y="4" class="lang-name">C</text><text x="16" y="19" class="lang-pct">0.1%</text></g>
+  <g transform="translate(167, 132)"><circle cx="5" cy="0" r="5" fill="#012456"/><text x="16" y="4" class="lang-name">PowerShell</text><text x="16" y="19" class="lang-pct">&lt;0.1%</text></g>
+</svg>

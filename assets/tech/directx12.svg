@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Direct3D 12">
+  <defs>
+    <linearGradient id="dx12_g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#107c10"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="52" fill="#161b22" stroke="#30363d" stroke-width="6"/>
+  <path d="M58 58 L198 198 M198 58 L58 198" stroke="url(#dx12_g)" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="76" fill="none" stroke="#22c55e" stroke-opacity="0.35" stroke-width="6"/>
+  <rect x="74" y="102" width="108" height="52" rx="12" fill="#0d1117" stroke="#22c55e" stroke-width="5"/>
+  <text x="128" y="139" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="34" font-weight="800" fill="#e6edf3">DX12</text>
+</svg>

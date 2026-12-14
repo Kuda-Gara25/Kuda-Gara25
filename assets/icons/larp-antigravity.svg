@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="larp-antigravity">
+  <defs>
+    <linearGradient id="larp_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c2430"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="larp_accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#1793D1"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#larp_bg)" stroke="#1793D1" stroke-width="4"/>
+  <!-- Outer isometric shader prism -->
+  <polygon points="64,18 104,41 104,87 64,110 24,87 24,41" fill="none" stroke="url(#larp_accent)" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Upper lit face -->
+  <polygon points="64,18 104,41 64,64 24,41" fill="#1793D1" fill-opacity="0.30"/>
+  <!-- Right face -->
+  <polygon points="104,41 104,87 64,110 64,64" fill="#1793D1" fill-opacity="0.16"/>
+  <!-- Inner antigravity delta / shader core -->
+  <polygon points="64,34 86,78 64,68 42,78" fill="#e6edf3"/>
+  <polygon points="64,34 86,78 64,68" fill="#58a6ff" fill-opacity="0.55"/>
+  <!-- Pipeline scanline accents -->
+  <line x1="64" y1="74" x2="64" y2="108" stroke="#58a6ff" stroke-width="3" stroke-dasharray="4 4"/>
+</svg>

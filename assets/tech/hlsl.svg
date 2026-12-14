@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="HLSL">
+  <defs>
+    <linearGradient id="hlsl_g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1793D1"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="52" fill="#161b22" stroke="#30363d" stroke-width="6"/>
+  <polygon points="128,36 206,80 206,154 128,198 50,154 50,80" fill="none" stroke="url(#hlsl_g)" stroke-width="10" stroke-linejoin="round"/>
+  <polygon points="128,36 206,80 128,124 50,80" fill="#1793D1" fill-opacity="0.28"/>
+  <polygon points="128,124 206,80 206,154 128,198" fill="#1793D1" fill-opacity="0.14"/>
+  <line x1="128" y1="124" x2="128" y2="198" stroke="#38bdf8" stroke-width="7"/>
+  <text x="128" y="228" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="38" font-weight="800" letter-spacing="3" fill="#e6edf3">HLSL</text>
+</svg>
