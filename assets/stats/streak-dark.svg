@@ -29,10 +29,10 @@
   </g>
   <text x="247.5" y="74" text-anchor="middle" class="curr-num">8</text>
   <text x="247.5" y="122" text-anchor="middle" class="curr-label">Current Streak</text>
-  <text x="247.5" y="142" text-anchor="middle" class="date-sub">Dec 7, 2026 - Present</text>
+  <text x="247.5" y="142" text-anchor="middle" class="date-sub">Dec 7 - Dec 14, 2026</text>
 
   <!-- Right column: Longest Streak -->
   <text x="412.5" y="72" text-anchor="middle" class="big-num">8</text>
   <text x="412.5" y="102" text-anchor="middle" class="side-label">Longest Streak</text>
-  <text x="412.5" y="124" text-anchor="middle" class="date-sub">Dec 7, 2026 - Present</text>
+  <text x="412.5" y="124" text-anchor="middle" class="date-sub">Dec 7 - Dec 14, 2026</text>
 </svg>
