@@ -27,9 +27,9 @@
   <g transform="translate(237.5, 11)">
     <path d="M10 1C10 1 16.5 6.4 16.5 12.2C16.5 15.9 13.6 18.8 10 18.8C6.4 18.8 3.5 15.9 3.5 12.2C3.5 9.8 4.8 7.5 6.2 6.1C6.2 8.2 7.5 9.4 8.6 9.4C7.9 6.4 9.1 3.3 10 1Z" fill="#1793D1"/>
   </g>
-  <text x="247.5" y="74" text-anchor="middle" class="curr-num">2</text>
+  <text x="247.5" y="74" text-anchor="middle" class="curr-num">0</text>
   <text x="247.5" y="122" text-anchor="middle" class="curr-label">Current Streak</text>
-  <text x="247.5" y="142" text-anchor="middle" class="date-sub">Dec 19 - Dec 20, 2026</text>
+  <text x="247.5" y="142" text-anchor="middle" class="date-sub">No active streak</text>
 
   <!-- Right column: Longest Streak -->
   <text x="412.5" y="72" text-anchor="middle" class="big-num">9</text>
